@@ -8,7 +8,7 @@ This repository contains public documentation and sanitized showcase material. I
 
 Use this repository’s **Report a vulnerability** feature to submit a private GitHub security advisory. That report is visible only to the reporter and repository maintainers during triage.
 
-Do not publish suspected vulnerabilities, screenshots containing private data, API keys, access tokens, credentials, or proof-of-concept payloads in public issues, pull requests, discussions, or comments. If the private advisory workflow is unavailable, use the official contact route published on [zynexai.co](https://zynexai.co/) to request a private reporting channel.
+Do not publish suspected vulnerabilities, screenshots containing private data, API keys, access tokens, credentials, or proof-of-concept payloads in public issues, pull requests, discussions, or comments. If the private advisory workflow is unavailable, contact the repository maintainers privately before disclosing details.
 
 ## What to include
 

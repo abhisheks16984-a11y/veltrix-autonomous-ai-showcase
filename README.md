@@ -6,7 +6,7 @@
 
 VELTRIX AUTONOMOUS CLOUD is an AI platform built to **reason, analyze, create, and act** across multiple domains. This repository is a public-facing product showcase for the VELTRIX AUTONOMOUS CLOUD vision, architecture, current product surfaces, and planned direction. It intentionally excludes proprietary production source code, customer data, deployment configuration, payment credentials, and private infrastructure details.
 
-> **Explore VELTRIX AUTONOMOUS CLOUD:** [https://zynexai.co/](https://zynexai.co/)
+> **Explore the VELTRIX AUTONOMOUS CLOUD showcase:** [repository home](https://github.com/abhisheks16984-a11y/veltrix-autonomous-ai-showcase)
 
 ## At a glance
 
@@ -86,7 +86,7 @@ VELTRIX AUTONOMOUS CLOUD currently uses a TypeScript web stack centered on React
 
 ## Getting started
 
-This is a **documentation-only showcase**, not a runnable software distribution. To explore the live product, visit [zynexai.co](https://zynexai.co/). To contribute public-safe documentation, begin with [CONTRIBUTING.md](CONTRIBUTING.md).
+This is a **documentation-only showcase**, not a runnable software distribution. To contribute public-safe documentation, begin with [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Community and support
 
@@ -106,4 +106,4 @@ This repository is a public documentation showcase. It is **not** an open-source
 
 ---
 
-**Visit [zynexai.co](https://zynexai.co/) to explore VELTRIX AUTONOMOUS CLOUD. If the showcase is useful, please star the repository and follow its updates.**
+**Explore VELTRIX AUTONOMOUS CLOUD through this showcase. If it is useful, please star the repository and follow its updates.**
