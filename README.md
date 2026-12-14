@@ -1,12 +1,12 @@
-# ZYNEX Autonomous AI
+# VELTRIX AUTONOMOUS CLOUD
 
 ## Intelligence That Acts.
 
-![ZYNEX Autonomous AI — Intelligence That Acts.](assets/branding/zynex-github-social-preview.png)
+![VELTRIX AUTONOMOUS CLOUD — Intelligence That Acts.](assets/branding/veltrix-github-social-preview.png)
 
-ZYNEX is an AI platform built to **reason, analyze, create, and act** across multiple domains. This repository is a public-facing product showcase for the ZYNEX vision, architecture, current product surfaces, and planned direction. It intentionally excludes proprietary production source code, customer data, deployment configuration, payment credentials, and private infrastructure details.
+VELTRIX AUTONOMOUS CLOUD is an AI platform built to **reason, analyze, create, and act** across multiple domains. This repository is a public-facing product showcase for the VELTRIX AUTONOMOUS CLOUD vision, architecture, current product surfaces, and planned direction. It intentionally excludes proprietary production source code, customer data, deployment configuration, payment credentials, and private infrastructure details.
 
-> **Explore ZYNEX:** [https://zynexai.co/](https://zynexai.co/)
+> **Explore VELTRIX AUTONOMOUS CLOUD:** [https://zynexai.co/](https://zynexai.co/)
 
 ## At a glance
 
@@ -27,7 +27,7 @@ ZYNEX is an AI platform built to **reason, analyze, create, and act** across mul
 
 ## Current capabilities
 
-ZYNEX currently presents a web workspace for AI chat, programming assistance, code explanation and debugging, document and file analysis, website analysis, research support, mathematics and science assistance, educational support, content drafting, resume assistance, multilingual interaction, user profiles, conversation history, and subscription management.
+VELTRIX AUTONOMOUS CLOUD currently presents a web workspace for AI chat, programming assistance, code explanation and debugging, document and file analysis, website analysis, research support, mathematics and science assistance, educational support, content drafting, resume assistance, multilingual interaction, user profiles, conversation history, and subscription management.
 
 The platform also provides secure authentication, account-aware experiences, a technical intelligence documentation surface, and productivity-oriented tools. Availability may vary by plan, region, and release stage.
 
@@ -37,7 +37,7 @@ The repository includes a branded social-preview visual. Public-safe product scr
 
 ## Roadmap and research direction
 
-ZYNEX is being developed toward more autonomous, tool-aware, and goal-oriented workflows. The following areas are **planned or research-stage**, not represented as production-ready capabilities: autonomous engineering and self-audit, mission/action workflows, AI shopping intelligence, advanced automation, multi-agent collaboration, multi-node or consensus research, and advanced long-term memory.
+VELTRIX AUTONOMOUS CLOUD is being developed toward more autonomous, tool-aware, and goal-oriented workflows. The following areas are **planned or research-stage**, not represented as production-ready capabilities: autonomous engineering and self-audit, mission/action workflows, AI shopping intelligence, advanced automation, multi-agent collaboration, multi-node or consensus research, and advanced long-term memory.
 
 See [ROADMAP.md](ROADMAP.md) for the public roadmap and [docs/features.md](docs/features.md) for the distinction between current and planned capabilities.
 
@@ -72,7 +72,7 @@ No payment credentials, merchant identifiers, webhook secrets, or private implem
 
 ## Technology overview
 
-ZYNEX currently uses a TypeScript web stack centered on React, Vite, Express, tRPC, Drizzle ORM, a SQL database layer, and OAuth-based authentication. The platform uses AI/LLM infrastructure, file storage, and production monitoring appropriate to its web application. This showcase intentionally documents only high-level technologies; it does not publish private service addresses, environment values, or infrastructure configuration.
+VELTRIX AUTONOMOUS CLOUD currently uses a TypeScript web stack centered on React, Vite, Express, tRPC, Drizzle ORM, a SQL database layer, and OAuth-based authentication. The platform uses AI/LLM infrastructure, file storage, and production monitoring appropriate to its web application. This showcase intentionally documents only high-level technologies; it does not publish private service addresses, environment values, or infrastructure configuration.
 
 ## Explore the showcase
 
@@ -90,7 +90,7 @@ This is a **documentation-only showcase**, not a runnable software distribution.
 
 ## Community and support
 
-If this showcase is useful, consider starring the repository, following project updates through the official website, exploring ZYNEX, and sharing feedback through the product’s published channels. No social-media or community links are included unless they have been officially published.
+If this showcase is useful, consider starring the repository, following project updates through the official website, exploring VELTRIX AUTONOMOUS CLOUD, and sharing feedback through the product’s published channels. No social-media or community links are included unless they have been officially published.
 
 ## Contribute
 
@@ -102,8 +102,8 @@ Please read [SECURITY.md](SECURITY.md) before reporting a vulnerability and [CON
 
 ## License
 
-This repository is a public documentation showcase. It is **not** an open-source release of the ZYNEX production application. See [LICENSE](LICENSE).
+This repository is a public documentation showcase. It is **not** an open-source release of the VELTRIX AUTONOMOUS CLOUD production application. See [LICENSE](LICENSE).
 
 ---
 
-**Visit [zynexai.co](https://zynexai.co/) to explore ZYNEX. If the showcase is useful, please star the repository and follow its updates.**
+**Visit [zynexai.co](https://zynexai.co/) to explore VELTRIX AUTONOMOUS CLOUD. If the showcase is useful, please star the repository and follow its updates.**

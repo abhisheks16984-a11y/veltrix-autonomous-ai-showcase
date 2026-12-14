@@ -2,7 +2,7 @@
 
 ## Scope
 
-This repository contains public documentation and sanitized showcase material. It does not contain the ZYNEX production application or operational credentials.
+This repository contains public documentation and sanitized showcase material. It does not contain the VELTRIX AUTONOMOUS CLOUD production application or operational credentials.
 
 ## Reporting a security concern
 

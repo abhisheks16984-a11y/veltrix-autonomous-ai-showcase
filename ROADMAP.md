@@ -1,4 +1,4 @@
-# ZYNEX Roadmap
+# VELTRIX AUTONOMOUS CLOUD Roadmap
 
 This roadmap communicates direction, not delivery dates. Any item may change as product validation, security review, and technical feasibility evolve.
 

@@ -1,6 +1,6 @@
 # Conceptual Architecture
 
-ZYNEX uses a conceptual model that separates intelligence, product surfaces, security, communication, and user experience. It is designed to explain the product without revealing private infrastructure.
+VELTRIX AUTONOMOUS CLOUD uses a conceptual model that separates intelligence, product surfaces, security, communication, and user experience. It is designed to explain the product without revealing private infrastructure.
 
 ```mermaid
 flowchart TB

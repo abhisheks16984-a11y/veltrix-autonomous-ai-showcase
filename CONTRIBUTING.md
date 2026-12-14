@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for improving the ZYNEX public showcase. Contributions are limited to documentation, public-safe diagrams, sanitized examples, and approved visual placeholders.
+Thank you for improving the VELTRIX AUTONOMOUS CLOUD public showcase. Contributions are limited to documentation, public-safe diagrams, sanitized examples, and approved visual placeholders.
 
 Before proposing a change, confirm that it does not reveal proprietary source code, credentials, internal endpoints, user information, deployment configuration, payment details, or unpublished roadmap commitments. Keep claims evidence-based and mark planned work clearly.
 
